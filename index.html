@@ -377,4 +377,128 @@
 
     <section class="music-card">
       <div class="disc" id="disc">
-        <img src="IMG-20261
+        <img src="IMG-20261207-WA0030.jpg" alt="صورة القرص" />
+        <div class="disc-dot"></div>
+      </div>
+      <div class="music-name">موسيقى عيد ميلاد 𝑩𝒂𝒔𝒎𝒍𝒂 💖🎂</div>
+      <button type="button" class="music-btn" id="musicBtn" onclick="toggleAudio()">▶</button>
+      <audio id="audio" src="ssstik.io_1790955861239.mp3" loop preload="auto"></audio>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <img src="IMG-20261207-WA0030.jpg" alt="صورة 1" />
+        <p class="card-text">اللهم اني استودعك كل السنين التي مضت من عمري بأن تغفرها لي وتعفو عني، وأن تبارك لي في أيامى القادمه ربي إني لا أعلم خفايا عامي الجديد و لكني أثق بأنك قدرت لي الخير، ربي أستودعتك حياتي فأكتب لي السعادة  ، اللهم أجعله عام خير وحقق لي ما اتمنى 🤍🌸💝
+اللهم غيرني بما تريد واختر لي ماتشاء 💙💗✨.فاللهم اني سلمتك امري في الدنيا ف اجعل دنياي كما تحب واخرتي برحمتك💓 🤍✨
+اللهم إني أستودعك بعمري خيرًا فـ اغفر لي ما مضي وبارك فيما هو آتِ 
+فاللهُم اجعلني خفيف الظل طيّب الأثر لا أُضِر ولا أُضَر وارزقني حُسن الذِكر والسيره الطيبه واجعلني ممن يمُر كريماً بلا ضرر ❤️‍🔥🤍💙✨🍯</p>
+      </article>
+
+      <article class="card">
+        <img src="IMG-20261207-WA0033.jpg" alt="صورة 2" />
+        <p class="card-text">عيد ميلادي.. ال 17 🦋🦋
+
+لقد اتممت عاما جديدا وانا في زحامٍ من النعم ❤️ 
+اللهم اني استودعك عام مضى من عُمري فاغفر لي ماكان فيه وبارك لي في عامي الجديد واجعل القادم من حياتي أجمل واكتب لي الخير في كل أموري 🤍 
+اللهم عامآ  من الرضا والقناعه واجعلني بك اغنى واقوى 🌸
+
+ربيٰ لا أعلَم خَفايا عآميَ  ولَكني اثقْ بِأنگ قَدرتَ ليِ الخَير .. 
+  .. ربي أستودِعك حيآتي فأكتُب ليَ السعادة 🤍
+
+اللّهُمّ إنّي استودعتك أقداري فجمّلها لي بما شئت 🌸♥️🤍</p>
+      </article>
+
+      <article class="card">
+        <img src="IMG-20261207-WA0031.jpg" alt="صورة 3" />
+        <p class="card-text">🎉 1/1/2027 🎉</p>
+      </article>
+
+      <article class="card">
+        <img src="IMG-20261207-WA0034.jpg" alt="صورة 4" />
+        <p class="card-text">🎊 1/1/2027 🎊</p>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <a
+        href="https://api.whatsapp.com/send?phone=+201155852870&text=%D8%B9%D8%A7%D9%88%D8%B2%D8%A9%20%D8%B2%D9%8A%20%D8%A8%D9%80%D9%8A%D9%80%D8%B3%D9%80%D9%88"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="wa-btn"
+      >
+        <span>تواصل واتساب 💬💚</span>
+      </a>
+
+      <div class="sign">
+        من 𝑯𝒐𝒔𝒔𝒂𝒎 لـــ 𝑩𝒂𝒔𝒎𝒍𝒂
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    function openEnvelope() {
+      document.getElementById('openBtn').style.display = 'none';
+      document.getElementById('paperBox').style.display = 'block';
+      document.getElementById('passInput').focus();
+    }
+
+    function playAudio() {
+      var audio = document.getElementById('audio');
+      var btn = document.getElementById('musicBtn');
+      var disc = document.getElementById('disc');
+      audio.play().then(function () {
+        btn.textContent = '❚❚';
+        disc.classList.add('spinning');
+      }).catch(function () {
+        btn.textContent = '▶';
+        disc.classList.remove('spinning');
+      });
+    }
+
+    function toggleAudio() {
+      var audio = document.getElementById('audio');
+      var btn = document.getElementById('musicBtn');
+      var disc = document.getElementById('disc');
+      if (audio.paused) {
+        playAudio();
+      } else {
+        audio.pause();
+        btn.textContent = '▶';
+        disc.classList.remove('spinning');
+      }
+    }
+
+    function checkPassword() {
+      var val = document.getElementById('passInput').value.trim();
+      var err = document.getElementById('errMsg');
+      if (val === 'Beso5') {
+        err.textContent = '';
+        document.getElementById('lockScreen').style.display = 'none';
+        document.getElementById('mainPage').style.display = 'block';
+        window.scrollTo(0, 0);
+        playAudio();
+      } else {
+        err.textContent = 'الباسورد غلط يا قلبي';
+      }
+    }
+
+    var targetDate = new Date(2027, 0, 1, 0, 0, 0).getTime();
+    function updateCountdown() {
+      var now = Date.now();
+      var diff = targetDate > now ? targetDate - now : 0;
+      var days = Math.floor(diff / 86400000);
+      var hours = Math.floor((diff % 86400000) / 3600000);
+      var minutes = Math.floor((diff % 3600000) / 60000);
+      var seconds = Math.floor((diff % 60000) / 1000);
+
+      document.getElementById('day').textContent = days < 10 ? '0' + days : days;
+      document.getElementById('hr').textContent = hours < 10 ? '0' + hours : hours;
+      document.getElementById('min').textContent = minutes < 10 ? '0' + minutes : minutes;
+      document.getElementById('sec').textContent = seconds < 10 ? '0' + seconds : seconds;
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
