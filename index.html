@@ -21,7 +21,6 @@
       overflow-x: hidden;
     }
 
-    /* شاشة الظرف والورقة الداخلية */
     #lockScreen {
       min-height: 100vh;
       background: linear-gradient(150deg, #ff7aa2 0%, #e91e63 58%, #7b0b3c 100%);
@@ -133,7 +132,6 @@
       min-height: 22px;
     }
 
-    /* الصفحة الثانية */
     #mainPage {
       display: none;
       max-width: 540px;
@@ -187,7 +185,6 @@
       color: #7c4d61;
     }
 
-    /* ركن الأغنية الفخم بالقرص الدوار */
     .music-card {
       background: linear-gradient(135deg, #fffafd 0%, #ffeaf2 55%, #fff6e5 100%);
       border-radius: 60px;
@@ -262,7 +259,6 @@
       box-shadow: 0 5px 14px rgba(194, 24, 91, 0.3);
     }
 
-    /* الصور والكلام */
     .cards {
       display: flex;
       flex-direction: column;
@@ -293,7 +289,6 @@
       white-space: pre-line;
     }
 
-    /* واتساب والتوقيع */
     .footer {
       margin-top: 32px;
       text-align: center;
@@ -325,4 +320,61 @@
       font-size: 1.04rem;
       font-weight: 800;
       line-height: 1.75;
-      color: #880e4f
+      color: #880e4f;
+      box-shadow: 0 6px 16px rgba(194, 24, 91, 0.09);
+    }
+  </style>
+</head>
+<body>
+
+  <section id="lockScreen">
+    <div class="envelope-card">
+      <button type="button" class="open-btn" id="openBtn" onclick="openEnvelope()">
+        <div class="seal">🎂</div>
+        <div class="open-title">دوسي هنا يا 𝑩𝒂𝒔𝒎𝒍𝒂</div>
+        <div class="open-sub">اضغطي لفتح ظرف عيد الميلاد ✨💖</div>
+      </button>
+
+      <div id="paperBox">
+        <input
+          type="password"
+          id="passInput"
+          class="pass-input"
+          placeholder="𝑩𝒂𝒔𝒎𝒍𝒂"
+          autocomplete="off"
+          onkeydown="if(event.key==='Enter') checkPassword()"
+        />
+        <button type="button" class="submit-btn" onclick="checkPassword()">دوسي هنا يا صحبتي</button>
+        <div id="errMsg" class="err-msg"></div>
+      </div>
+    </div>
+  </section>
+
+  <main id="mainPage">
+    <header class="header">
+      <h1 class="title">✨ جــمــيــله شــهــر يــنــايــر 💖👑</h1>
+      <div class="counter-head">اجمل من يتم الــ12 🤍✨</div>
+
+      <div class="counter-grid">
+        <div class="counter-item">
+          <div class="num" id="sec">00</div>
+          <div class="lbl">ثانية</div>
+        </div>
+        <div class="counter-item">
+          <div class="num" id="min">00</div>
+          <div class="lbl">دقيقة</div>
+        </div>
+        <div class="counter-item">
+          <div class="num" id="hr">00</div>
+          <div class="lbl">ساعة</div>
+        </div>
+        <div class="counter-item">
+          <div class="num" id="day">00</div>
+          <div class="lbl">يوم</div>
+        </div>
+      </div>
+    </header>
+
+    <section class="music-card">
+      <div class="disc" id="disc">
+        <img src="IMG-20261
